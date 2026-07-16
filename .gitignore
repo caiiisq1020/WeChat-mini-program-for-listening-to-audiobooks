@@ -1,0 +1,19 @@
+# === IDE ===
+.idea/
+*.iml
+
+# === Maven ===
+target/
+
+# === Node.js ===
+node_modules/
+
+# === uni-app ===
+unpackage/
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === 项目配置 (含密钥) ===
+*.private.config.json
